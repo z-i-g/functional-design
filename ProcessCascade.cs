@@ -4,6 +4,7 @@ public static BoardState ProcessCascade(BoardState currentState)
 
     if (findedMatches.Count == 0)
         return currentState;
+    
 
     BoardState afterRemovalState = RemoveMatches(currentState, matches);
     BoardState afterFillEmptySpacesState = FillEmptySpaces(afterRemoval);
